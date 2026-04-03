@@ -37,7 +37,7 @@ Demostrar el dominio de patrones de diseño MVC, seguridad en aplicaciones web y
 ## 🔧 Instalación Local
 1. Clonar el repositorio:
     ```bash
-    git clone https://github.com/tu-usuario/smart-stock-pro.git
+    git clone https://github.com/andres26av/smart-stock-pro.git
     ```
 
 2. Instalar dependencias:
